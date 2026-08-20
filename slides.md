@@ -1,6 +1,7 @@
 ---
 theme: default
 title: Tertiary Sources
+favicon: Maxfav.png
 info: |
   ## Tertiary Sources
   Why We Don't Cite the Map of the Map
